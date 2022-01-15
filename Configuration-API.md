@@ -72,7 +72,7 @@ public class Example {
     public ExamplePart exampleSection = new ExamplePart();
 
     public Example(File file) {
-        PearlConfiguration configuration = PearlAPI.getInstance().getConfigurationManager().loadConfiguration(this, file, ConfigurationType.SIMPLE);
+        PearlConfiguration configuration = PearlAPI.getInstance().getConfigurationManager().loadConfiguration(this, file, ConfigurationType.DYNAMIC);
         configuration.load();
         configuration.save();
     }
