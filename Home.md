@@ -1,1 +1,1 @@
-Welcome to the api wiki!
+Welcome to the Pearl API Wiki
