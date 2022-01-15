@@ -34,7 +34,7 @@ Here is a list of classes and methods / fields for this package
 
 ### AbstractItem
 Abstract class that implement all methods of MenuItem and ItemCreator
-### FunctionalItem (Child class of MenuItem and ItemCreator)
+### FunctionalItem
 Same as AbstractItem but it is not abstract and an event consumer can be defined by the following method:
 * setConsumer(ItemConsumer consumer)
 
