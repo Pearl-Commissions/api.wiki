@@ -1,3 +1,5 @@
+Yaml Configuration API for bungeecord and spigot
+
 # Classes
 Here is a list of the classes for this package and their methods / fields
 ### PearlSection
