@@ -1,5 +1,7 @@
 Welcome to the Pearl API Wiki
 
+# Features
+
 ## Common Features
 * Yaml Configuration API with comments and annotations
 * Commands API
